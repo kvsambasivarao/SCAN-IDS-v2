@@ -1,0 +1,20 @@
+{
+  "whitelist": {
+    "precision": 1.0,
+    "recall": 0.33824,
+    "f1": 0.5054997608799617,
+    "replay_recall": 0.0
+  },
+  "frequency": {
+    "precision": 0.9985390369331464,
+    "recall": 0.34174,
+    "f1": 0.509208487304804,
+    "replay_recall": 0.0015
+  },
+  "entropy": {
+    "precision": 0.993761412051126,
+    "recall": 0.26124,
+    "f1": 0.4137210186240973,
+    "replay_recall": 0.0021666666666666666
+  }
+}

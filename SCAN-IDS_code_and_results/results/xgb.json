@@ -1,0 +1,88 @@
+{
+  "accuracy": 0.90459,
+  "precision": 0.8523678804001442,
+  "recall": 0.8550693333333333,
+  "macro_f1": 0.8532283781815122,
+  "train_minutes": 1.2968505422274272,
+  "severity": {
+    "accuracy": 0.90459,
+    "precision": 0.9451093188250994,
+    "recall": 0.8429771212121211,
+    "macro_f1": 0.8717598104422273
+  },
+  "per_class": {
+    "Normal": {
+      "precision": 0.8604119803751394,
+      "recall": 0.97156,
+      "f1-score": 0.9126142458599085,
+      "support": 50000.0
+    },
+    "DoS Attack": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6000.0
+    },
+    "Fuzzy Attack": {
+      "precision": 1.0,
+      "recall": 0.9853333333333333,
+      "f1-score": 0.9926124916051041,
+      "support": 6000.0
+    },
+    "Replay Attack": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 6000.0
+    },
+    "RPM Spoofing": {
+      "precision": 0.9998333611064822,
+      "recall": 1.0,
+      "f1-score": 0.9999166736105325,
+      "support": 6000.0
+    },
+    "Gear Spoofing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6000.0
+    },
+    "Brake Spoofing": {
+      "precision": 1.0,
+      "recall": 0.929,
+      "f1-score": 0.9631933644375325,
+      "support": 5000.0
+    },
+    "Steering Spoofing": {
+      "precision": 0.6807290600040958,
+      "recall": 0.6648,
+      "f1-score": 0.672670241829404,
+      "support": 5000.0
+    },
+    "Speed Spoofing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5000.0
+    },
+    "Sensor Flooding": {
+      "precision": 0.9827044025157232,
+      "recall": 1.0,
+      "f1-score": 0.9912767644726408,
+      "support": 5000.0
+    },
+    "accuracy": 0.90459,
+    "macro avg": {
+      "precision": 0.8523678804001442,
+      "recall": 0.8550693333333333,
+      "f1-score": 0.8532283781815122,
+      "support": 100000.0
+    },
+    "weighted avg": {
+      "precision": 0.8533676649799494,
+      "recall": 0.90459,
+      "f1-score": 0.8772158913798713,
+      "support": 100000.0
+    }
+  }
+}
